@@ -1,0 +1,6 @@
+{
+  "name": "FreshVision AI",
+  "description": "AI-powered food freshness detection and quality inspection dashboard with real-time camera capture, Grad-CAM explainability, SQLite inspection history, and PDF/CSV reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
